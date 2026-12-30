@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-workshop-skills"
+version = "0.1.0"
+requires-python = ">=3.11"
+license = "MIT"
+readme = "README.md"
+dynamic = ["dependencies"]
+
+[project.urls]
+Repository = "https://github.com/BrierAinz/agent-workshop-skills"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools]
+packages = []
+
+[tool.setuptools.data-files]
+"share/agent-workshop-skills/blind-review" = ["blind-review/*.md"]
+"share/agent-workshop-skills/blind-review/scripts" = ["blind-review/scripts/*.py"]
+"share/agent-workshop-skills/forge-skill" = ["forge-skill/*.md"]
+"share/agent-workshop-skills/forge-skill/scripts" = ["forge-skill/scripts/*.py"]
+"share/agent-workshop-skills/git-snapshot" = ["git-snapshot/*.md"]
+"share/agent-workshop-skills/git-snapshot/scripts" = ["git-snapshot/scripts/*.py"]
+"share/agent-workshop-skills/inspect-skill" = ["inspect-skill/*.md"]
+"share/agent-workshop-skills/inspect-skill/scripts" = ["inspect-skill/scripts/*.py"]
+"share/agent-workshop-skills/model-3d" = ["model-3d/*.md"]
+"share/agent-workshop-skills/model-3d/scripts" = ["model-3d/scripts/*.py"]
+"share/agent-workshop-skills/preview-clip" = ["preview-clip/*.md"]
+"share/agent-workshop-skills/preview-clip/scripts" = ["preview-clip/scripts/*.py"]

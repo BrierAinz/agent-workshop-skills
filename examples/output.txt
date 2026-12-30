@@ -1,0 +1,5 @@
+frames=1 changed=500 outside=0 readers=2 strips=8 each
+reader=1 frame=0 detail=B
+reader=1 frame=0 full=B
+reader=2 frame=0 detail=B
+reader=2 frame=0 full=B
